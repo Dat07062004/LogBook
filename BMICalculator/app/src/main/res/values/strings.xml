@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">BMICalculator</string>
+    <string name="bmi_heading">BMI CALCULATOR</string>
+    <string name="bmi_subtitle">BALANCE OF THE BODY</string>
+    <string name="weight_label">Weight</string>
+    <string name="height_label">Height</string>
+    <string name="calculate_bmi">Calculate BMI</string>
+    <string name="reset">Reset</string>
+    <string name="bmi_value_default">--</string>
+    <string name="bmi_category_default">Enter your details</string>
+    <string-array name="weight_units">
+        <item>kg</item>
+        <item>lbs</item>
+    </string-array>
+
+    <string-array name="height_units">
+        <item>cm</item>
+        <item>m</item>
+        <item>inch</item>
+    </string-array>
+</resources>

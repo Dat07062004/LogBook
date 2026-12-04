@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gothic_background">#0D0D0F</color>
+    <color name="gothic_surface">#19191D</color>
+    <color name="gothic_primary">#751D35</color>
+    <color name="gothic_gold">#B89A60</color>
+    <color name="gothic_text">#EDE5D8</color>
+    <color name="gothic_secondary_text">#A29BA5</color>
+    <color name="gothic_border">#655338</color>
+    <color name="gothic_underweight">#8DAACB</color>
+    <color name="gothic_normal">#82B29A</color>
+    <color name="gothic_overweight">#D9AC66</color>
+    <color name="gothic_obesity">#DF7777</color>
+</resources>

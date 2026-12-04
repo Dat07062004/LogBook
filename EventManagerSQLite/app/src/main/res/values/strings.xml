@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Event Manager SQLite</string>
+    <string name="main_heading">EVENT MANAGER</string>
+    <string name="main_subtitle">Chronicle of Events</string>
+    <string name="your_events">YOUR EVENTS</string>
+    <string name="event_count">0 events</string>
+    <string name="empty_events">No events yet. Add your first event.</string>
+    <string name="add_event">ADD EVENT</string>
+    <string name="footer_text">Tempus fugit</string>
+    <string name="add_event_heading">ADD EVENT</string>
+    <string name="add_event_subtitle">Create a New Entry</string>
+    <string name="event_name_hint">Event name</string>
+    <string name="event_date_hint">Event date</string>
+    <string name="event_location_hint">Event location</string>
+    <string name="event_organiser_hint">Event organiser</string>
+    <string name="event_date_label">Date: </string>
+    <string name="event_location_label">Location: </string>
+    <string name="event_organiser_label">Organiser: </string>
+    <string name="event_name_label">Event name</string>
+    <string name="event_date_label_form">Event date</string>
+    <string name="event_location_label_form">Event location</string>
+    <string name="event_organiser_label_form">Event organiser</string>
+    <string name="event_type_label">Event type</string>
+    <string name="event_status_label">Event status</string>
+    <string name="edit_event">EDIT EVENT</string>
+    <string name="update_event">UPDATE EVENT</string>
+    <string name="edit_button">EDIT</string>
+    <string name="delete_button">DELETE</string>
+    <string name="event_status_format">Status: %1$s</string>
+    <string name="event_date_format">Date: %1$s</string>
+    <string name="event_location_format">Location: %1$s</string>
+    <string name="event_organiser_format">Organiser: %1$s</string>
+    <string name="save_event">SAVE EVENT</string>
+    <string name="cancel">Cancel</string>
+    <string name="back">Back</string>
+
+    <string-array name="event_statuses">
+        <item>Upcoming</item>
+        <item>Completed</item>
+        <item>Cancelled</item>
+    </string-array>
+
+    <string-array name="event_types">
+        <item>Select event type</item>
+        <item>Conference</item>
+        <item>Workshop</item>
+        <item>Seminar</item>
+        <item>Social</item>
+        <item>Other</item>
+    </string-array>
+</resources>

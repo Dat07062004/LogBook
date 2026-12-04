@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.BMICalculator" parent="Base.Theme.BMICalculator" />
+</resources>

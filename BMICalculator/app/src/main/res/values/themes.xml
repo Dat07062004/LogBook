@@ -1,0 +1,15 @@
+<resources>
+    <style name="Base.Theme.BMICalculator" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/gothic_background</item>
+        <item name="android:colorBackground">@color/gothic_background</item>
+        <item name="android:textColor">@color/gothic_text</item>
+        <item name="colorPrimary">@color/gothic_primary</item>
+        <item name="colorOnPrimary">@color/gothic_text</item>
+        <item name="colorSurface">@color/gothic_surface</item>
+        <item name="colorOnSurface">@color/gothic_text</item>
+        <item name="android:statusBarColor">@color/gothic_background</item>
+        <item name="android:navigationBarColor">@color/gothic_background</item>
+    </style>
+
+    <style name="Theme.BMICalculator" parent="Base.Theme.BMICalculator" />
+</resources>

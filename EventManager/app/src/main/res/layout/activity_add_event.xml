@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/addEventRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context=".AddEventActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <Button
+                android:id="@+id/buttonBack"
+                style="@style/GothicSecondaryButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minHeight="44dp"
+                android:text="@string/back" />
+
+            <TextView
+                style="@style/GothicHeading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/add_event_heading" />
+
+            <TextView
+                style="@style/GothicSecondaryText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/add_event_subtitle" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/gothic_divider" />
+
+            <TextView
+                style="@style/GothicSectionHeading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/event_name_label" />
+
+            <EditText
+                android:id="@+id/editEventName"
+                style="@style/GothicInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:hint="@string/event_name_hint"
+                android:inputType="textCapWords"
+                android:importantForAutofill="no" />
+
+            <TextView
+                style="@style/GothicSectionHeading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="@string/event_date_label_form" />
+
+            <EditText
+                android:id="@+id/editEventDate"
+                style="@style/GothicInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:hint="@string/event_date_hint"
+                android:inputType="date"
+                android:importantForAutofill="no"
+                android:focusable="false"
+                android:clickable="true"
+                android:cursorVisible="false" />
+
+            <TextView
+                style="@style/GothicSectionHeading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="@string/event_location_label_form" />
+
+            <EditText
+                android:id="@+id/editEventLocation"
+                style="@style/GothicInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:hint="@string/event_location_hint"
+                android:inputType="textCapWords"
+                android:importantForAutofill="no" />
+
+            <TextView
+                style="@style/GothicSectionHeading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="@string/event_organiser_label_form" />
+
+            <EditText
+                android:id="@+id/editEventOrganiser"
+                style="@style/GothicInput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:hint="@string/event_organiser_hint"
+                android:inputType="textPersonName"
+                android:importantForAutofill="no" />
+
+            <TextView
+                style="@style/GothicSectionHeading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="@string/event_type_label" />
+
+            <Spinner
+                android:id="@+id/spinnerEventType"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_input"
+                android:padding="12dp"
+                android:popupBackground="@color/gothic_surface" />
+
+            <Button
+                android:id="@+id/buttonSaveEvent"
+                style="@style/GothicPrimaryButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="@string/save_event" />
+
+            <Button
+                android:id="@+id/buttonCancel"
+                style="@style/GothicSecondaryButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/cancel" />
+        </LinearLayout>
+</ScrollView>
